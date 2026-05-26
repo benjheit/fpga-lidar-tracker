@@ -1,0 +1,11 @@
+venv/
+*.bit
+*.bin
+*.log
+__pycache__/
+*.pyc
+.Vivado/
+lidar_tracker.runs/
+lidar_tracker.cache/
+lidar_tracker.hw/
+lidar_tracker.ip_user_files/
